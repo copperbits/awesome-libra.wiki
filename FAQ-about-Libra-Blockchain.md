@@ -1,5 +1,11 @@
 On the 18th of June 2019, the social network Facebook announced the first branded cryptocurrency project — Libra. It is a "reliable digital currency and global financial infrastructure" based on blockchain technology that will allow billions of users to make financial transactions around the world. We have gathered the most interesting facts. The information is below.
 
+
+## Contents
+- [FAQ](#faq)
+- [Resources](#resources)
+
+## FAQ
 - **Libra Blockchain - what does it mean?**
 
 > The Libra Blockchain is a decentralized, programmable database designed to support a low-volatility cryptocurrency that will have the ability to serve as an efficient medium of exchange for billions of people around the world.
@@ -64,3 +70,21 @@ On the 18th of June 2019, the social network Facebook announced the first brande
 Among the large companies that have not yet joined the project — the "big four" leaders of the technology industry - Apple, Google, Amazon, and Microsoft. Also, there are no banks in the Association.
 
 ![Libra Blockchain Partners](https://libra.org/en-US/wp-content/uploads/sites/23/2019/06/network-partners-illustration-1.png)
+
+
+## Resources
+
+1. [Libra White Paper Shows How Facebook Borrowed From Bitcoin and Ethereum](https://www.coindesk.com/libra-white-paper-shows-how-facebook-borrowed-from-bitcoin-and-ethereum)
+2. [Facebook unveils global digital coin called Libra](https://www.ft.com/content/af6b1d48-90cc-11e9-aea1-2b1d33ac3271)
+3. [Official Post by Mark Zuckerberg](https://www.facebook.com/4/posts/10107693323579671?s=100000333925885&sfns=mo)
+4. [What Facebook's Cryptocurrency Means: 6 Predictions](https://www.forbes.com/sites/caitlinlong/2019/06/09/what-facebooks-cryptocurrency-means-6-predictions/#198a7a087022)
+5. [Calibra - A New Digital Wallet for a New Digital Currency](https://newsroom.fb.com/news/2019/06/coming-in-2020-calibra/)
+6. [Project Libra: Facebook to launch stablecoin-based payments network](https://finance.yahoo.com/news/pro(ject-libra-facebook-launch-stablecoin-235524680.html)
+7. [Thoughts on Libra “Blockchain”](https://medium.com/@lopp/thoughts-on-libra-blockchain-49b8f6c26372)
+8. [Facebook announces the Libra Cryptocurrency with the release of Libra Whitepaper](https://hackernoon.com/fac(ebook-announces-libra-cryptocurrency-cb0f496102e7)
+9. [Binance First Look: Libra](https://info.binance.com/en/research/marketresearch/libra.html)
+10. [Facebook announces Libra cryptocurrency: All you need to know](https://techcrunch.com/2019/06/18/facebook-libra/)
+11. [The 10 most important things you need to know about Facebook’s new cryptocurrency, Libra](https://www.theblockcrypto.com/2019/06/18/10-most-important-things-you-need-to-know-about-facebooks-new-cryptocurrency-libra/)
+12. [Facebook releases plan for its Libra cryptocurrency to ‘meet the daily financial needs of billions of people’](https://www.theblockcrypto.com/2019/06/18/facebook-libra-cryptocurrency-calibra-launch/)
+13. [КРИПТОВАЛЮТА LIBRA ОТ FACEBOOK](https://bulldog.black/2019/06/15/kriptovaljuta-libra-ot-facebook-decentralizacija-kak-zarabotat-gde-whitepaper/) - Currency Libra from Facebook. Decentralization? How to earn? Where Whitepaper? (Russian)
+14. [Что известно о криптовалюте Facebook Libra и зачем она нужна Марку Цукербергу](https://vc.ru/finance/71909-chto-izvestno-o-kriptovalyute-facebook-libra-i-zachem-ona-nuzhna-marku-cukerbergu) - What we know about Facebook Libra cryptocurrency and why Mark Zuckerberg need it (Russian)
